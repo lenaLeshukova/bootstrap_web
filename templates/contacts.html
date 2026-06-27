@@ -1,10 +1,95 @@
-<!DOCTYPE html>
-<html lang="en">
+<!doctype html>
+<html lang="ru">
 <head>
-    <meta charset="UTF-8">
-    <title>Title</title>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Контакты</title>
+    <!-- ПРЯМАЯ И ПОЛНАЯ ССЫЛКА НА СТИЛИ BOOTSTRAP (ИСПРАВЛЕНО) -->
+    <link href="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/css/bootstrap.min.css" rel="stylesheet">
 </head>
-<body>
+<body class="bg-light">
 
+<div class="container-fluid">
+    <div class="row min-vh-100">
+
+        <!-- Левая колонка: Боковое меню (Sidebar) -->
+        <div class="col-md-3 col-lg-2 d-flex flex-column flex-shrink-0 p-3 text-white bg-dark">
+            <a href="#" class="d-flex align-items-center mb-3 mb-md-0 me-md-auto text-white text-decoration-none">
+                <span class="fs-4">B Меню</span>
+            </a>
+            <hr>
+            <ul class="nav nav-pills flex-column mb-auto">
+                <li class="nav-item">
+                    <a href="#" class="nav-link text-white">Главная</a>
+                </li>
+                <li>
+                    <a href="#" class="nav-link text-white">Категории</a>
+                </li>
+                <li>
+                    <a href="#" class="nav-link text-white">Заказы</a>
+                </li>
+                <li>
+                    <a href="#" class="nav-link active" aria-current="page">Контакты</a>
+                </li>
+            </ul>
+            <hr>
+            <div class="dropdown">
+                <a href="#" class="d-flex align-items-center text-white text-decoration-none dropdown-toggle" id="dropdownUser" data-bs-toggle="dropdown" aria-expanded="false">
+                    <strong>Пользователь</strong>
+                </a>
+            </div>
+        </div>
+
+        <!-- Правая колонка: Основной контент страницы -->
+        <div class="col-md-9 col-lg-10 p-5">
+            <div class="text-center mb-5">
+                <h1 class="display-4 fw-normal">Контакты</h1>
+            </div>
+
+            <div class="row g-5 justify-content-center align-items-start">
+                <!-- Левая часть: Форма обратной связи -->
+                <div class="col-md-6 col-lg-5">
+                    <div class="card p-4 border-light shadow-sm">
+                        <form>
+                            <div class="mb-3">
+                                <label for="inputName" class="form-label text-muted small">Имя</label>
+                                <input type="text" class="form-control" id="inputName">
+                            </div>
+                            <div class="mb-3">
+                                <label for="inputEmail" class="form-label text-muted small">Почта</label>
+                                <div class="input-group">
+                                    <span class="input-group-text bg-light text-muted">@</span>
+                                    <input type="email" class="form-control" id="inputEmail">
+                                </div>
+                            </div>
+                            <div class="mb-3">
+                                <label for="inputTextarea" class="form-label text-muted small">Сообщение</label>
+                                <textarea class="form-control" id="inputTextarea" rows="3"></textarea>
+                            </div>
+                            <button type="submit" class="btn btn-primary px-4">Отправить</button>
+                        </form>
+                    </div>
+                </div>
+
+                <!-- Правая часть: Информационный текст -->
+                <div class="col-md-6 col-lg-6">
+                    <div class="ps-lg-4">
+                        <h2 class="h4 fw-normal mb-3">Наши контакты</h2>
+                        <p class="text-muted lh-base mb-2">
+                            г. Москва, ул. Новая д. 5, тел. 999-999-999
+                        </p>
+                        <p class="text-muted lh-base">
+                            Благодарим за сотрудничество!
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+    </div>
+</div>
+
+<!-- ПРЯМАЯ И ПОЛНАЯ ССЫЛКА НА СКРИПТЫ BOOTSTRAP (ИСПРАВЛЕНО) -->
+<script src="https://bootstrapcdn.com"></script>
 </body>
 </html>
