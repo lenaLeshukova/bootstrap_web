@@ -10,7 +10,7 @@ class MyServer(BaseHTTPRequestHandler):
         # 1. Отправляем успешный статус ответа 200 OK
         self.send_response(200)
 
-        # 2. Меняем тип данных на HTML (как просит задание)
+        # 2. Меняем тип данных на HTML
         self.send_header("Content-type", "text/html; charset=utf-8")
         self.end_headers()
 
